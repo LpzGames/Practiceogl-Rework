@@ -1,5 +1,10 @@
 # PracticeOgl Rework v2.4
 
+> [!IMPORTANT]
+> El repositorio base y original pertenece a [AoC-Gamers](https://github.com/AoC-Gamers/practiceogl_rework).
+
+---
+
 [EN] [translation](https://translate.google.com/translate?sl=es&tl=en&u=https://github.com/AoC-Gamers/practiceogl_rework)
 
 PracticeOgl Rework es una configuración recreativa para Left 4 Dead 2, cuyo objetivo es brindar herramientas para pruebas y prácticas de habilidades.
